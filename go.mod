@@ -3,7 +3,7 @@ module github.com/git-pkgs/secrets
 go 1.26.0
 
 require (
-	github.com/expr-lang/expr v1.17.8
+	github.com/expr-lang/expr v1.18.1
 	github.com/flier/gohs v1.2.3
 	github.com/git-pkgs/history v0.2.0
 	github.com/git-pkgs/magic v0.6.0
