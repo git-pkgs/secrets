@@ -7,7 +7,7 @@ require (
 	github.com/flier/gohs v1.2.3
 	github.com/git-pkgs/history v0.2.0
 	github.com/git-pkgs/magic v0.6.0
-	github.com/git-pkgs/sarif v0.1.3
+	github.com/git-pkgs/sarif v0.2.0
 	github.com/git-pkgs/scan v0.1.1
 	github.com/google/go-cmp v0.7.0
 	github.com/hashicorp/go-version v1.9.0
