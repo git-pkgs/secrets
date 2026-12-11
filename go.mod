@@ -1,6 +1,6 @@
 module github.com/git-pkgs/secrets
 
-go 1.26.0
+go 1.27.5
 
 require (
 	github.com/expr-lang/expr v1.18.1

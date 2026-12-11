@@ -6,10 +6,10 @@ occurrence, and attributes findings to commits and paths.
 
 ## Build
 
-Requires Go 1.26 or later. The default build embeds a compiled pattern
-database for the [git-pkgs/scan](https://github.com/git-pkgs/scan) prefilter
-and uses Go's standard regexp package for rule matching. It has no native
-library dependencies:
+The default build embeds a compiled pattern database for the
+[git-pkgs/scan](https://github.com/git-pkgs/scan) prefilter and uses Go's
+standard regexp package for rule matching. It has no native library
+dependencies:
 
 ```sh
 CGO_ENABLED=0 go build -o secrets .
